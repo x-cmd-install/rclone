@@ -14,11 +14,11 @@ x install rclone
 
 ## Code insight
 
-Total: **424,465** lines of code across **1432** files in the top 5 languages.
+Total: **424,474** lines of code across **1432** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 324,929 | 43,103 | 37,829 | 1226 |
+| Go | 324,938 | 43,103 | 37,829 | 1226 |
 | Html | 87,756 | 220 | 261 | 53 |
 | Yaml | 4,141 | 222 | 13 | 135 |
 | Python | 1,561 | 91 | 205 | 15 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.76.0` (2026-11-06)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-30
 - **Assets in release**: 51
 
 ## Popularity
 
-- **Stars**: 61,360 · **Forks**: 5,766 · **Open issues**: 6,403 · **Contributors**: 1,110
+- **Stars**: 61,387 · **Forks**: 5,779 · **Open issues**: 6,414 · **Contributors**: 1,110
 
 ## Totals (cumulative)
 
-- **Releases**: 134 · **Merged PRs**: 2741 · **Open PRs**: 384 · **Closed issues**: 5415 · **Open issues**: 988 · **Commits**: 10846
+- **Releases**: 134 · **Merged PRs**: 2742 · **Open PRs**: 398 · **Closed issues**: 5416 · **Open issues**: 998 · **Commits**: 10847
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 48 | 95 | 24 | 68 | 77 |
-| last60d | 2026-09-30 | 2 | 126 | 135 | 59 | 104 | 280 |
-| 90d | 2026-08-31 | 3 | 197 | 178 | 80 | 128 | 503 |
-| last180d | 2026-06-02 | 6 | 323 | 235 | 165 | 174 | 1009 |
-| 360d | 2025-12-04 | 16 | 483 | 304 | 268 | 246 | 1482 |
-| last720d | 2024-12-09 | 28 | 751 | 353 | 529 | 353 | 2421 |
+| 30d | 2026-10-31 | 1 | 48 | 109 | 25 | 77 | 78 |
+| last60d | 2026-10-01 | 2 | 125 | 147 | 60 | 112 | 281 |
+| 90d | 2026-09-01 | 3 | 197 | 192 | 80 | 138 | 504 |
+| last180d | 2026-06-03 | 6 | 324 | 248 | 164 | 184 | 1010 |
+| 360d | 2025-12-05 | 16 | 484 | 318 | 268 | 256 | 1483 |
+| last720d | 2024-12-10 | 28 | 752 | 367 | 526 | 363 | 2422 |
 
 ## Release assets
 
@@ -130,4 +130,4 @@ Install metadata for rclone lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:45:05Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:26:09Z._
