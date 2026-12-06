@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 61,534 · **Forks**: 5,811 · **Open issues**: 6,429 · **Contributors**: 1,113
+- **Stars**: 61,565 · **Forks**: 5,814 · **Open issues**: 6,430 · **Contributors**: 1,113
 
 ## Totals (cumulative)
 
-- **Releases**: 134 · **Merged PRs**: 2748 · **Open PRs**: 426 · **Closed issues**: 5421 · **Open issues**: 1008 · **Commits**: 10869
+- **Releases**: 134 · **Merged PRs**: 2748 · **Open PRs**: 428 · **Closed issues**: 5421 · **Open issues**: 1009 · **Commits**: 10869
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 44 | 129 | 24 | 80 | 100 |
-| last60d | 2026-10-06 | 2 | 118 | 172 | 56 | 118 | 303 |
-| 90d | 2026-09-06 | 2 | 187 | 215 | 77 | 147 | 527 |
-| last180d | 2026-06-08 | 5 | 328 | 271 | 164 | 195 | 1033 |
-| 360d | 2025-12-10 | 16 | 486 | 343 | 269 | 265 | 1506 |
-| last720d | 2024-12-15 | 28 | 755 | 395 | 529 | 371 | 2412 |
+| 30d | 2026-11-06 | 1 | 40 | 128 | 21 | 79 | 66 |
+| last60d | 2026-10-07 | 2 | 118 | 172 | 56 | 119 | 276 |
+| 90d | 2026-09-07 | 2 | 187 | 216 | 76 | 147 | 489 |
+| last180d | 2026-06-09 | 5 | 327 | 273 | 163 | 196 | 1022 |
+| 360d | 2025-12-11 | 15 | 484 | 345 | 267 | 266 | 1495 |
+| last720d | 2024-12-16 | 28 | 754 | 397 | 527 | 372 | 2410 |
 
 ## Release assets
 
@@ -121,25 +121,6 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/rclone/rclone/releases/download/v1.76.0/SHA256SUMS) | 4.7 KiB | `other` |
 | [version.txt](https://github.com/rclone/rclone/releases/download/v1.76.0/version.txt) | 15 B | `other` |
 
-## Distribution status
-
-Reported by **249** distros on [repology.org](https://repology.org/project/rclone). **57** are ✅ on the latest upstream release, **122** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.75.2` | ⚠️ outdated |
-| Debian 14 | `1.75.2` | ⚠️ outdated |
-| Debian 13 | `1.60.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.60.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.60.1` | ⚠️ outdated |
-| Arch | `1.76.0` | ✅ latest |
-| Homebrew | `1.76.0` | ✅ latest |
-| Fedora rawhide | `1.75.2` | ⚠️ outdated |
-| Nix unstable | `1.76.0` | ✅ latest |
-| Void | `1.76.0` | ✅ latest |
-| Alpine edge | `1.76.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.76.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for rclone lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `rclone` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -149,4 +130,4 @@ Install metadata for rclone lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:04:36Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:53:49Z._
