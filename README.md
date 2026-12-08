@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.76.0` (2026-11-06)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-07
 - **Assets in release**: 51
 
 ## Popularity
 
-- **Stars**: 61,565 · **Forks**: 5,814 · **Open issues**: 6,430 · **Contributors**: 1,113
+- **Stars**: 61,617 · **Forks**: 5,825 · **Open issues**: 6,440 · **Contributors**: 1,112
 
 ## Totals (cumulative)
 
-- **Releases**: 134 · **Merged PRs**: 2748 · **Open PRs**: 428 · **Closed issues**: 5421 · **Open issues**: 1009 · **Commits**: 10869
+- **Releases**: 134 · **Merged PRs**: 2748 · **Open PRs**: 440 · **Closed issues**: 5421 · **Open issues**: 1019 · **Commits**: 10870
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 40 | 128 | 21 | 79 | 66 |
-| last60d | 2026-10-07 | 2 | 118 | 172 | 56 | 119 | 276 |
-| 90d | 2026-09-07 | 2 | 187 | 216 | 76 | 147 | 489 |
-| last180d | 2026-06-09 | 5 | 327 | 273 | 163 | 196 | 1022 |
-| 360d | 2025-12-11 | 15 | 484 | 345 | 267 | 266 | 1495 |
-| last720d | 2024-12-16 | 28 | 754 | 397 | 527 | 372 | 2410 |
+| 30d | 2026-11-08 | 0 | 33 | 137 | 18 | 86 | 67 |
+| last60d | 2026-10-09 | 2 | 115 | 183 | 56 | 128 | 277 |
+| 90d | 2026-09-09 | 2 | 181 | 224 | 75 | 155 | 490 |
+| last180d | 2026-06-11 | 5 | 327 | 283 | 160 | 205 | 1023 |
+| 360d | 2025-12-13 | 15 | 479 | 356 | 265 | 275 | 1496 |
+| last720d | 2024-12-18 | 28 | 754 | 409 | 525 | 381 | 2407 |
 
 ## Release assets
 
@@ -130,4 +130,4 @@ Install metadata for rclone lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:53:49Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:13:01Z._
