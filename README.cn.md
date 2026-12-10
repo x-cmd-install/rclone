@@ -14,11 +14,11 @@ x install rclone
 
 ## 代码洞察
 
-合计: **424,879** 行代码（覆盖前 5 种语言、共 **1434** 个文件）。
+合计: **426,994** 行代码（覆盖前 5 种语言、共 **1443** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 325,342 | 43,165 | 37,867 | 1228 |
+| Go | 327,457 | 43,459 | 38,027 | 1237 |
 | Html | 87,756 | 220 | 261 | 53 |
 | Yaml | 4,142 | 223 | 13 | 135 |
 | Python | 1,561 | 91 | 205 | 15 |
@@ -42,103 +42,84 @@ x install rclone
 
 ## 发布
 
-- **最新版本**: `v1.76.0` (2026-11-06)
-- **最近提交**: 2026-12-08
+- **最新版本**: `v1.76.1` (2026-12-09)
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 51 个
 
 ## 流行度
 
-- **Star**: 61,655 · **Fork**: 5,835 · **开放 issue**: 6,444 · **贡献者**: 1,112
+- **Star**: 61,684 · **Fork**: 5,839 · **开放 issue**: 6,447 · **贡献者**: 1,112
 
 ## 累计统计
 
-- **发布数**: 134 · **已合并 PR**: 2749 · **开放 PR**: 445 · **已关闭 issue**: 5422 · **开放 issue**: 1022 · **提交数**: 10881
+- **发布数**: 135 · **已合并 PR**: 2749 · **开放 PR**: 450 · **已关闭 issue**: 5422 · **开放 issue**: 1025 · **提交数**: 10907
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 31 | 139 | 17 | 89 | 78 |
-| last60d | 2026-10-10 | 1 | 115 | 187 | 56 | 131 | 288 |
-| 90d | 2026-09-10 | 2 | 179 | 227 | 75 | 157 | 501 |
-| last180d | 2026-06-12 | 5 | 328 | 288 | 159 | 207 | 1034 |
-| 360d | 2025-12-14 | 15 | 479 | 361 | 265 | 278 | 1507 |
-| last720d | 2024-12-19 | 28 | 754 | 413 | 525 | 384 | 2418 |
+| 30d | 2026-11-10 | 1 | 29 | 140 | 16 | 88 | 101 |
+| last60d | 2026-10-11 | 2 | 112 | 192 | 54 | 132 | 314 |
+| 90d | 2026-09-11 | 3 | 178 | 231 | 75 | 159 | 527 |
+| last180d | 2026-06-13 | 6 | 327 | 292 | 159 | 210 | 1060 |
+| 360d | 2025-12-15 | 16 | 477 | 366 | 264 | 280 | 1533 |
+| last720d | 2024-12-20 | 29 | 754 | 417 | 525 | 387 | 2441 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [MD5SUMS](https://github.com/rclone/rclone/releases/download/v1.76.0/MD5SUMS) | 3.2 KiB | `other` |
-| [rclone-v1.76.0-aix-ppc64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-aix-ppc64.zip) | 30.0 MiB | `other` |
-| [rclone-v1.76.0-freebsd-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-freebsd-386.zip) | 28.8 MiB | `other` |
-| [rclone-v1.76.0-freebsd-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-freebsd-amd64.zip) | 30.3 MiB | `other` |
-| [rclone-v1.76.0-freebsd-arm-v6.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-freebsd-arm-v6.zip) | 28.7 MiB | `other` |
-| [rclone-v1.76.0-freebsd-arm-v7.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-freebsd-arm-v7.zip) | 28.6 MiB | `other` |
-| [rclone-v1.76.0-freebsd-arm.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-freebsd-arm.zip) | 28.7 MiB | `other` |
-| [rclone-v1.76.0-linux-386.deb](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-386.deb) | 29.6 MiB | `other` |
-| [rclone-v1.76.0-linux-386.rpm](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-386.rpm) | 30.5 MiB | `other` |
-| [rclone-v1.76.0-linux-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-386.zip) | 29.2 MiB | `other` |
-| [rclone-v1.76.0-linux-amd64.deb](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-amd64.deb) | 31.2 MiB | `native/linux/x64` |
-| [rclone-v1.76.0-linux-amd64.rpm](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-amd64.rpm) | 32.2 MiB | `native/linux/x64` |
-| [rclone-v1.76.0-linux-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-amd64.zip) | 30.7 MiB | `native/linux/x64` |
-| [rclone-v1.76.0-linux-arm-v6.deb](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm-v6.deb) | 29.6 MiB | `native/linux/arm` |
-| [rclone-v1.76.0-linux-arm-v6.rpm](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm-v6.rpm) | 30.4 MiB | `native/linux/arm` |
-| [rclone-v1.76.0-linux-arm-v6.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm-v6.zip) | 29.0 MiB | `native/linux/arm` |
-| [rclone-v1.76.0-linux-arm-v7.deb](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm-v7.deb) | 29.5 MiB | `native/linux/arm` |
-| [rclone-v1.76.0-linux-arm-v7.rpm](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm-v7.rpm) | 30.4 MiB | `native/linux/arm` |
-| [rclone-v1.76.0-linux-arm-v7.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm-v7.zip) | 29.0 MiB | `native/linux/arm` |
-| [rclone-v1.76.0-linux-arm.deb](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm.deb) | 29.6 MiB | `native/linux/arm` |
-| [rclone-v1.76.0-linux-arm.rpm](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm.rpm) | 30.4 MiB | `native/linux/arm` |
-| [rclone-v1.76.0-linux-arm.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm.zip) | 29.0 MiB | `native/linux/arm` |
-| [rclone-v1.76.0-linux-arm64.deb](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm64.deb) | 28.5 MiB | `native/linux/arm64` |
-| [rclone-v1.76.0-linux-arm64.rpm](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm64.rpm) | 29.3 MiB | `native/linux/arm64` |
-| [rclone-v1.76.0-linux-arm64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm64.zip) | 27.9 MiB | `native/linux/arm64` |
-| [rclone-v1.76.0-linux-mips.deb](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-mips.deb) | 27.7 MiB | `other` |
-| [rclone-v1.76.0-linux-mips.rpm](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-mips.rpm) | 28.9 MiB | `other` |
-| [rclone-v1.76.0-linux-mips.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-mips.zip) | 27.6 MiB | `other` |
-| [rclone-v1.76.0-linux-mipsle.deb](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-mipsle.deb) | 27.6 MiB | `other` |
-| [rclone-v1.76.0-linux-mipsle.rpm](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-mipsle.rpm) | 28.5 MiB | `other` |
-| [rclone-v1.76.0-linux-mipsle.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-mipsle.zip) | 27.3 MiB | `other` |
-| [rclone-v1.76.0-netbsd-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-netbsd-386.zip) | 28.8 MiB | `other` |
-| [rclone-v1.76.0-netbsd-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-netbsd-amd64.zip) | 30.3 MiB | `other` |
-| [rclone-v1.76.0-netbsd-arm-v6.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-netbsd-arm-v6.zip) | 28.6 MiB | `other` |
-| [rclone-v1.76.0-netbsd-arm-v7.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-netbsd-arm-v7.zip) | 28.6 MiB | `other` |
-| [rclone-v1.76.0-netbsd-arm.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-netbsd-arm.zip) | 28.7 MiB | `other` |
-| [rclone-v1.76.0-openbsd-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-openbsd-386.zip) | 28.8 MiB | `other` |
-| [rclone-v1.76.0-openbsd-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-openbsd-amd64.zip) | 30.3 MiB | `other` |
-| [rclone-v1.76.0-osx-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-osx-amd64.zip) | 34.1 MiB | `native/darwin/x64` |
-| [rclone-v1.76.0-osx-arm64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-osx-arm64.zip) | 31.7 MiB | `native/darwin/arm64` |
-| [rclone-v1.76.0-plan9-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-plan9-386.zip) | 21.5 MiB | `other` |
-| [rclone-v1.76.0-plan9-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-plan9-amd64.zip) | 22.6 MiB | `other` |
-| [rclone-v1.76.0-solaris-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-solaris-amd64.zip) | 29.7 MiB | `other` |
-| [rclone-v1.76.0-vendor.tar.gz](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-vendor.tar.gz) | 17.8 MiB | `native/unknown` |
-| [rclone-v1.76.0-windows-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-386.zip) | 28.8 MiB | `native/win/x64` |
-| [rclone-v1.76.0-windows-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-amd64.zip) | 30.7 MiB | `native/win/x64` |
-| [rclone-v1.76.0-windows-arm64.zip](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-arm64.zip) | 27.7 MiB | `native/win/arm64` |
-| [rclone-v1.76.0.tar.gz](https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0.tar.gz) | 16.4 MiB | `native/unknown` |
-| [SHA1SUMS](https://github.com/rclone/rclone/releases/download/v1.76.0/SHA1SUMS) | 3.6 KiB | `other` |
-| [SHA256SUMS](https://github.com/rclone/rclone/releases/download/v1.76.0/SHA256SUMS) | 4.7 KiB | `other` |
-| [version.txt](https://github.com/rclone/rclone/releases/download/v1.76.0/version.txt) | 15 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/rclone) 上共有 **254** 个发行版报告此项目。**62** 个 ✅ 已是最新上游版本，**122** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.75.2` | ⚠️ outdated |
-| Debian 14 | `1.75.2` | ⚠️ outdated |
-| Debian 13 | `1.60.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.60.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.60.1` | ⚠️ outdated |
-| Arch | `1.76.0` | ✅ latest |
-| Homebrew | `1.76.0` | ✅ latest |
-| Fedora rawhide | `1.75.2` | ⚠️ outdated |
-| Nix unstable | `1.76.0` | ✅ latest |
-| Void | `1.76.0` | ✅ latest |
-| Alpine edge | `1.76.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.76.0` | ✅ latest |
+| [MD5SUMS](https://github.com/rclone/rclone/releases/download/v1.76.1/MD5SUMS) | 3.2 KiB | `other` |
+| [rclone-v1.76.1-aix-ppc64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-aix-ppc64.zip) | 29.5 MiB | `other` |
+| [rclone-v1.76.1-freebsd-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-386.zip) | 28.3 MiB | `other` |
+| [rclone-v1.76.1-freebsd-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-amd64.zip) | 29.9 MiB | `other` |
+| [rclone-v1.76.1-freebsd-arm-v6.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-arm-v6.zip) | 28.2 MiB | `other` |
+| [rclone-v1.76.1-freebsd-arm-v7.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-arm-v7.zip) | 28.2 MiB | `other` |
+| [rclone-v1.76.1-freebsd-arm.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-arm.zip) | 28.3 MiB | `other` |
+| [rclone-v1.76.1-linux-386.deb](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-386.deb) | 29.2 MiB | `other` |
+| [rclone-v1.76.1-linux-386.rpm](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-386.rpm) | 30.0 MiB | `other` |
+| [rclone-v1.76.1-linux-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-386.zip) | 28.7 MiB | `other` |
+| [rclone-v1.76.1-linux-amd64.deb](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.deb) | 30.7 MiB | `native/linux/x64` |
+| [rclone-v1.76.1-linux-amd64.rpm](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.rpm) | 31.7 MiB | `native/linux/x64` |
+| [rclone-v1.76.1-linux-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.zip) | 30.3 MiB | `native/linux/x64` |
+| [rclone-v1.76.1-linux-arm-v6.deb](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v6.deb) | 29.1 MiB | `native/linux/arm` |
+| [rclone-v1.76.1-linux-arm-v6.rpm](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v6.rpm) | 29.9 MiB | `native/linux/arm` |
+| [rclone-v1.76.1-linux-arm-v6.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v6.zip) | 28.6 MiB | `native/linux/arm` |
+| [rclone-v1.76.1-linux-arm-v7.deb](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v7.deb) | 29.1 MiB | `native/linux/arm` |
+| [rclone-v1.76.1-linux-arm-v7.rpm](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v7.rpm) | 29.9 MiB | `native/linux/arm` |
+| [rclone-v1.76.1-linux-arm-v7.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v7.zip) | 28.5 MiB | `native/linux/arm` |
+| [rclone-v1.76.1-linux-arm.deb](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm.deb) | 29.1 MiB | `native/linux/arm` |
+| [rclone-v1.76.1-linux-arm.rpm](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm.rpm) | 30.0 MiB | `native/linux/arm` |
+| [rclone-v1.76.1-linux-arm.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm.zip) | 28.6 MiB | `native/linux/arm` |
+| [rclone-v1.76.1-linux-arm64.deb](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.deb) | 28.0 MiB | `native/linux/arm64` |
+| [rclone-v1.76.1-linux-arm64.rpm](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.rpm) | 28.8 MiB | `native/linux/arm64` |
+| [rclone-v1.76.1-linux-arm64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.zip) | 27.4 MiB | `native/linux/arm64` |
+| [rclone-v1.76.1-linux-mips.deb](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mips.deb) | 27.2 MiB | `other` |
+| [rclone-v1.76.1-linux-mips.rpm](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mips.rpm) | 28.4 MiB | `other` |
+| [rclone-v1.76.1-linux-mips.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mips.zip) | 27.0 MiB | `other` |
+| [rclone-v1.76.1-linux-mipsle.deb](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mipsle.deb) | 27.2 MiB | `other` |
+| [rclone-v1.76.1-linux-mipsle.rpm](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mipsle.rpm) | 28.0 MiB | `other` |
+| [rclone-v1.76.1-linux-mipsle.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mipsle.zip) | 26.8 MiB | `other` |
+| [rclone-v1.76.1-netbsd-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-netbsd-386.zip) | 28.3 MiB | `other` |
+| [rclone-v1.76.1-netbsd-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-netbsd-amd64.zip) | 29.9 MiB | `other` |
+| [rclone-v1.76.1-netbsd-arm-v6.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-netbsd-arm-v6.zip) | 28.2 MiB | `other` |
+| [rclone-v1.76.1-netbsd-arm-v7.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-netbsd-arm-v7.zip) | 28.2 MiB | `other` |
+| [rclone-v1.76.1-netbsd-arm.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-netbsd-arm.zip) | 28.2 MiB | `other` |
+| [rclone-v1.76.1-openbsd-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-openbsd-386.zip) | 28.3 MiB | `other` |
+| [rclone-v1.76.1-openbsd-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-openbsd-amd64.zip) | 29.9 MiB | `other` |
+| [rclone-v1.76.1-osx-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-amd64.zip) | 33.7 MiB | `native/darwin/x64` |
+| [rclone-v1.76.1-osx-arm64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-arm64.zip) | 31.2 MiB | `native/darwin/arm64` |
+| [rclone-v1.76.1-plan9-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-plan9-386.zip) | 21.0 MiB | `other` |
+| [rclone-v1.76.1-plan9-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-plan9-amd64.zip) | 22.1 MiB | `other` |
+| [rclone-v1.76.1-solaris-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-solaris-amd64.zip) | 29.3 MiB | `other` |
+| [rclone-v1.76.1-vendor.tar.gz](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-vendor.tar.gz) | 16.7 MiB | `native/unknown` |
+| [rclone-v1.76.1-windows-386.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-386.zip) | 28.4 MiB | `native/win/x64` |
+| [rclone-v1.76.1-windows-amd64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-amd64.zip) | 30.3 MiB | `native/win/x64` |
+| [rclone-v1.76.1-windows-arm64.zip](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-arm64.zip) | 27.3 MiB | `native/win/arm64` |
+| [rclone-v1.76.1.tar.gz](https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1.tar.gz) | 16.5 MiB | `native/unknown` |
+| [SHA1SUMS](https://github.com/rclone/rclone/releases/download/v1.76.1/SHA1SUMS) | 3.6 KiB | `other` |
+| [SHA256SUMS](https://github.com/rclone/rclone/releases/download/v1.76.1/SHA256SUMS) | 4.7 KiB | `other` |
+| [version.txt](https://github.com/rclone/rclone/releases/download/v1.76.1/version.txt) | 15 B | `other` |
 
 ## 改进这些数据
 
@@ -149,4 +130,4 @@ rclone 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:44:24Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:09:32Z._
