@@ -1,12 +1,12 @@
-- repo: wikidata
-  srcname: Q56795481
-  visiblename: Rclone
+- repo: chromebrew
+  srcname: rclone
+  visiblename: rclone
   version: 1.76.0
   origversion: null
-  status: newest
-  summary: cloud storage management software
+  status: outdated
+  summary: Rclone is a command-line program to manage files on cloud storage.
   licenses:
-    - MIT License
+    - MIT
 - repo: artix
   subrepo: world
   srcname: rclone
@@ -14,7 +14,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-1
-  status: newest
+  status: outdated
   summary: rsync for cloud storage
   licenses:
     - MIT
@@ -23,28 +23,16 @@
   visiblename: rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Sync files to and from many cloud storage providers
   licenses:
     - MIT
-- repo: pkgsrc_current
-  srcname: net/rclone
-  binname: rclone
-  visiblename: net/rclone
-  version: 1.76.0
-  origversion: 1.76.0nb1
-  status: newest
-  summary: Rsync for cloud storage
-  maintainers:
-    - leot@netbsd.org
-  categories:
-    - net
 - repo: aur
   srcname: rclone-beta-bin
   binname: rclone-beta-bin
   visiblename: rclone-beta-bin
-  version: 1.77.0_beta.10871.01b41146a
-  origversion: 1.77.0_beta.10871.01b41146a-1
+  version: 1.77.0_beta.10907.d281d507e
+  origversion: 1.77.0_beta.10907.d281d507e-1
   status: ignored
   summary: Sync files to and from Google Drive, S3, Swift, Cloudfiles, Dropbox and Google Cloud Storage. (Beta version)
   maintainers:
@@ -70,7 +58,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage
   maintainers:
     - mike@crute.us
@@ -83,7 +71,7 @@
   visiblename: rclone-bash-completion
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Bash completions for rclone
   maintainers:
     - mike@crute.us
@@ -96,7 +84,7 @@
   visiblename: rclone-doc
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage (documentation)
   maintainers:
     - mike@crute.us
@@ -109,7 +97,7 @@
   visiblename: rclone-fish-completion
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Fish completions for rclone
   maintainers:
     - mike@crute.us
@@ -122,7 +110,7 @@
   visiblename: rclone-zsh-completion
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Zsh completions for rclone
   maintainers:
     - mike@crute.us
@@ -135,7 +123,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage
   maintainers:
     - mike@crute.us
@@ -148,7 +136,7 @@
   visiblename: rclone-bash-completion
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Bash completions for rclone
   maintainers:
     - mike@crute.us
@@ -161,7 +149,7 @@
   visiblename: rclone-doc
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage (documentation)
   maintainers:
     - mike@crute.us
@@ -174,7 +162,7 @@
   visiblename: rclone-fish-completion
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Fish completions for rclone
   maintainers:
     - mike@crute.us
@@ -187,7 +175,7 @@
   visiblename: rclone-zsh-completion
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Zsh completions for rclone
   maintainers:
     - mike@crute.us
@@ -201,7 +189,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-alt1
-  status: newest
+  status: outdated
   summary: '"rsync" for cloud storage'
   maintainers:
     - obirvalger@altlinux.org
@@ -214,8 +202,8 @@
   srcname: rclone
   binname: rclone
   visiblename: rclone
-  version: 1.76.0
-  origversion: 1.76.0-1
+  version: 1.76.1
+  origversion: 1.76.1-1
   status: newest
   summary: rsync for cloud storage
   licenses:
@@ -227,7 +215,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage
   licenses:
     - MIT
@@ -238,7 +226,7 @@
   visiblename: rclone-bashcomp
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage (bash completions)
   licenses:
     - MIT
@@ -249,7 +237,7 @@
   visiblename: rclone-doc
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage (documentation)
   licenses:
     - MIT
@@ -260,7 +248,7 @@
   visiblename: rclone-fishcomp
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage (fish completions)
   licenses:
     - MIT
@@ -271,7 +259,7 @@
   visiblename: rclone-man
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage (manual pages)
   licenses:
     - MIT
@@ -282,7 +270,7 @@
   visiblename: rclone-zshcomp
   version: 1.76.0
   origversion: 1.76.0-r0
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage (zsh completions)
   licenses:
     - MIT
@@ -291,29 +279,32 @@
   visiblename: rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Commandline tool for file sync
 - repo: chocolatey
   binname: rclone.portable
   visiblename: rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Commandline tool for file sync
-- repo: chromebrew
+- repo: amazon_2
   srcname: rclone
   visiblename: rclone
-  version: 1.76.0
-  origversion: null
-  status: newest
-  summary: Rclone is a command-line program to manage files on cloud storage.
+  version: 1.55.1
+  origversion: 1.55.1-1.amzn2.0.1
+  status: outdated
+  summary: Rsync for cloud storage
   licenses:
     - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: exherbo
   subrepo: tombriden
   srcname: net-misc/rclone
   visiblename: net-misc/rclone
-  version: 1.76.0
+  version: 1.76.1
   origversion: null
   status: newest
   summary: rsync for cloud storage
@@ -321,13 +312,29 @@
     - fallback-mnt-exherbo@repology
   categories:
     - net-misc
+- repo: fedora_rawhide
+  subrepo: development
+  srcname: rclone
+  binnames:
+    - rclone
+    - rclone-debuginfo
+    - rclone-debugsource
+  visiblename: rclone
+  version: 1.76.1
+  origversion: 1.76.1-6.fc46
+  status: newest
+  summary: Rsync for cloud storage
+  licenses:
+    - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LGPL-3.0-only AND MIT AND MPL-2.0 AND (Apache-2.0 OR MIT)
+  categories:
+    - Unspecified
 - repo: freebsd
   srcname: net/rclone
   binname: rclone
   visiblename: net/rclone
   version: 1.76.0
   origversion: 1.76.0_2
-  status: newest
+  status: outdated
   summary: Sync files to and from various cloud services
   maintainers:
     - tremere@cainites.net
@@ -338,7 +345,7 @@
   visiblename: net-misc/rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A program to sync files to and from various cloud storage providers
   maintainers:
     - perfinion@gentoo.org
@@ -358,12 +365,12 @@
   visiblename: rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   summary: '@code{rsync} for cloud storage'
 - repo: homebrew
   srcname: rclone
   visiblename: rclone
-  version: 1.76.0
+  version: 1.76.1
   origversion: null
   status: newest
   summary: Rsync for cloud storage
@@ -379,7 +386,7 @@
   visiblename: net-misc/rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A program to sync files to and from various cloud storage providers
   maintainers:
     - perfinion@gentoo.org
@@ -397,7 +404,7 @@
   srcname: net/rclone
   binname: rclone
   visiblename: rclone
-  version: 1.76.0
+  version: 1.76.1
   origversion: null
   status: newest
   summary: Rclone is a command line cloud-service sync program
@@ -415,7 +422,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-1.mga10
-  status: newest
+  status: outdated
   summary: A cloud storage cloning tool
   licenses:
     - MIT
@@ -429,7 +436,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-1.mga11
-  status: newest
+  status: outdated
   summary: A cloud storage cloning tool
   licenses:
     - MIT
@@ -442,7 +449,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-1
-  status: newest
+  status: outdated
   summary: rsync for cloud storage
   licenses:
     - MIT
@@ -453,7 +460,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-1
-  status: newest
+  status: outdated
   summary: rsync for cloud storage
   licenses:
     - MIT
@@ -462,38 +469,38 @@
   srcname: rclone
   binname: rclone
   visiblename: rclone
-  version: 1.76.0
-  origversion: 1.76.0-1
+  version: 1.76.1
+  origversion: 1.76.1-1
   status: newest
   summary: rsync for cloud storage
   licenses:
     - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-rclone
-  binname: mingw-w64-clang-x86_64-rclone
-  visiblename: mingw-w64-clang-x86_64-rclone
-  version: 1.76.0
-  origversion: 1.76.0-1
+  binname: mingw-w64-clang-x86_64-librclone
+  visiblename: mingw-w64-clang-x86_64-librclone
+  version: 1.76.1
+  origversion: 1.76.1-1
   status: newest
-  summary: Cloud-aware file synchronization utility (mingw-w64)
+  summary: Cloud-aware file synchronization library (mingw-w64)
   licenses:
     - spdx:MIT
 - repo: msys2_clang64
   srcname: mingw-w64-rclone
-  binname: mingw-w64-clang-x86_64-librclone
-  visiblename: mingw-w64-clang-x86_64-librclone
-  version: 1.76.0
-  origversion: 1.76.0-1
+  binname: mingw-w64-clang-x86_64-rclone
+  visiblename: mingw-w64-clang-x86_64-rclone
+  version: 1.76.1
+  origversion: 1.76.1-1
   status: newest
-  summary: Cloud-aware file synchronization library (mingw-w64)
+  summary: Cloud-aware file synchronization utility (mingw-w64)
   licenses:
     - spdx:MIT
 - repo: msys2_clangarm64
   srcname: mingw-w64-rclone
   binname: mingw-w64-clang-aarch64-rclone
   visiblename: mingw-w64-clang-aarch64-rclone
-  version: 1.76.0
-  origversion: 1.76.0-1
+  version: 1.76.1
+  origversion: 1.76.1-1
   status: newest
   summary: Cloud-aware file synchronization utility (mingw-w64)
   licenses:
@@ -502,8 +509,8 @@
   srcname: mingw-w64-rclone
   binname: mingw-w64-clang-aarch64-librclone
   visiblename: mingw-w64-clang-aarch64-librclone
-  version: 1.76.0
-  origversion: 1.76.0-1
+  version: 1.76.1
+  origversion: 1.76.1-1
   status: newest
   summary: Cloud-aware file synchronization library (mingw-w64)
   licenses:
@@ -512,8 +519,8 @@
   srcname: mingw-w64-rclone
   binname: mingw-w64-ucrt-x86_64-rclone
   visiblename: mingw-w64-ucrt-x86_64-rclone
-  version: 1.76.0
-  origversion: 1.76.0-1
+  version: 1.76.1
+  origversion: 1.76.1-1
   status: newest
   summary: Cloud-aware file synchronization utility (mingw-w64)
   licenses:
@@ -522,8 +529,8 @@
   srcname: mingw-w64-rclone
   binname: mingw-w64-ucrt-x86_64-librclone
   visiblename: mingw-w64-ucrt-x86_64-librclone
-  version: 1.76.0
-  origversion: 1.76.0-1
+  version: 1.76.1
+  origversion: 1.76.1-1
   status: newest
   summary: Cloud-aware file synchronization library (mingw-w64)
   licenses:
@@ -533,7 +540,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Command line program to sync files and directories to and from major cloud storage
   maintainers:
     - sandro.jaeckel@gmail.com
@@ -544,7 +551,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Command line program to sync files and directories to and from major cloud storage
   maintainers:
     - sandro.jaeckel@gmail.com
@@ -555,7 +562,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Command line program to sync files and directories to and from major cloud storage
   maintainers:
     - sandro.jaeckel@gmail.com
@@ -565,7 +572,7 @@
   srcname: sysutils/rclone
   binname: rclone
   visiblename: sysutils/rclone
-  version: 1.76.0
+  version: 1.76.1
   origversion: null
   status: newest
   summary: rsync for cloud storage
@@ -579,8 +586,8 @@
   binnames:
     - rclone
   visiblename: rclone
-  version: 1.76.0
-  origversion: 1.76.0-1mamba
+  version: 1.76.1
+  origversion: 1.76.1-1mamba
   status: newest
   summary: A command-line program to sync files and directories to and from different cloud storage providers
   maintainers:
@@ -601,7 +608,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-2.1
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage
   licenses:
     - MIT
@@ -618,23 +625,62 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-199.1
+  status: legacy
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Networking/Web/Utilities
+- repo: opensuse_network_tumbleweed
+  srcname: rclone
+  binnames:
+    - rclone
+    - rclone-debuginfo
+    - rclone-debugsource
+    - rclone-bash-completion
+    - rclone-zsh-completion
+  visiblename: rclone
+  version: 1.76.1
+  origversion: 1.76.1-200.1
   status: newest
   summary: Rsync for cloud storage
   licenses:
     - MIT
   categories:
     - Productivity/Networking/Web/Utilities
+- repo: pkgsrc_current
+  srcname: net/rclone
+  binname: rclone
+  visiblename: net/rclone
+  version: 1.76.0
+  origversion: 1.76.0nb2
+  status: outdated
+  summary: Rsync for cloud storage
+  maintainers:
+    - leot@netbsd.org
+  categories:
+    - net
 - repo: pld
   srcname: rclone
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-1
-  status: newest
+  status: outdated
+- repo: pclinuxos
+  srcname: rclone
+  visiblename: rclone
+  version: 1.69.0
+  origversion: 1.69.0-1pclos2025
+  status: outdated
+  summary: A cloud storage cloning tool
+  categories:
+    - Networking/File transfer
+  vulnerable: true
 - repo: scoop
   subrepo: main
   binname: rclone
   visiblename: rclone
-  version: 1.76.0
+  version: 1.76.1
   origversion: null
   status: newest
   licenses:
@@ -643,7 +689,7 @@
   subrepo: versions
   binname: rclone-beta
   visiblename: rclone-beta
-  version: 1.77.0-beta.10881.7b2cb79d8
+  version: 1.77.0-beta.10907.d281d507e
   origversion: null
   status: untrusted
   licenses:
@@ -653,7 +699,7 @@
   visiblename: network/rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - phalange@komputermatrix.com
   categories:
@@ -662,7 +708,7 @@
   srcname: rclone
   binname: rclone
   visiblename: rclone
-  version: 1.76.0
+  version: 1.76.1
   origversion: null
   status: newest
   summary: Sync files to and from Google Drive, S3, Swift, Cloudfiles, etc.
@@ -676,7 +722,7 @@
   srcname: rclone
   binname: rclone-dbginfo
   visiblename: rclone-dbginfo
-  version: 1.76.0
+  version: 1.76.1
   origversion: null
   status: newest
   summary: Debug symbols for rclone
@@ -692,7 +738,7 @@
   visiblename: bin/rclone
   version: 1.76.0
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -701,7 +747,7 @@
   srcname: bin/rclone
   binname: bin/rclone
   visiblename: bin/rclone
-  version: 1.76.0
+  version: 1.76.1
   origversion: null
   status: newest
   maintainers:
@@ -712,8 +758,8 @@
   subrepo: extra
   srcname: rclone
   visiblename: rclone
-  version: 1.76.0
-  origversion: 1.76.0-1
+  version: 1.76.1
+  origversion: 1.76.1-1
   status: newest
   summary: command line program to sync files and directories to and from different cloud storage providers.
   maintainers:
@@ -721,7 +767,7 @@
 - repo: t2
   srcname: rclone
   visiblename: rclone
-  version: 1.76.0
+  version: 1.76.1
   origversion: null
   status: newest
   summary: Rsync for cloud storage
@@ -735,12 +781,21 @@
   srcname: rclone
   binname: rclone
   visiblename: rclone
-  version: 1.76.0
+  version: 1.76.1
   origversion: null
   status: newest
   summary: rsync for cloud storage
   maintainers:
     - termux@github
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.76.1
+  origversion: 1.76.1-2~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
 - repo: void_x86_64
   subrepo: x86_64
   srcname: rclone
@@ -748,7 +803,7 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0_1
-  status: newest
+  status: outdated
   summary: Rsync for cloud storage
   maintainers:
     - orphan@voidlinux.org
@@ -760,15 +815,134 @@
   visiblename: rclone
   version: 1.76.0
   origversion: 1.76.0-2~ops2deb
-  status: newest
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
+- repo: wikidata
+  srcname: Q56795481
+  visiblename: Rclone
+  version: 1.76.0
+  origversion: null
+  status: outdated
+  summary: cloud storage management software
+  licenses:
+    - MIT License
+- repo: amazon_2
+  srcname: rclone
+  visiblename: rclone
+  version: 1.55.1
+  origversion: 1.55.1-1.amzn2.0.6
+  status: outdated
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: rclone
+  visiblename: rclone
+  version: 1.55.1
+  origversion: 1.55.1-1.amzn2.0.7
+  status: outdated
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: rclone
+  visiblename: rclone
+  version: 1.55.1
+  origversion: 1.55.1-1.amzn2.0.8
+  status: outdated
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: rclone
+  visiblename: rclone
+  version: 1.55.1
+  origversion: 1.55.1-1.amzn2.0.9
+  status: outdated
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: rclone
+  visiblename: rclone
+  version: 1.55.1
+  origversion: 1.55.1-1.amzn2
+  status: outdated
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: wakemeops
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.64.1
-  origversion: 1.64.1-2~ops2deb
+  version: 1.72.1
+  origversion: 1.72.1-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.72.0
+  origversion: 1.72.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.71.2
+  origversion: 1.71.2-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.71.1
+  origversion: 1.71.1-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.71.0
+  origversion: 1.71.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.70.3
+  origversion: 1.70.3-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -807,8 +981,8 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.69.3
-  origversion: 1.69.3-2~ops2deb
+  version: 1.73.1
+  origversion: 1.73.1-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -817,8 +991,40 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.69.1
-  origversion: 1.69.1-2~ops2deb
+  version: 1.73.0
+  origversion: 1.73.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: amazon_2
+  srcname: rclone
+  visiblename: rclone
+  version: 1.55.1
+  origversion: 1.55.1-1.amzn2.0.4
+  status: outdated
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.73.2
+  origversion: 1.73.2-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.69.3
+  origversion: 1.69.3-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -833,423 +1039,6 @@
   maintainers:
     - ops2deb@upciti.com
   vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.68.1
-  origversion: 1.68.1-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.69.0
-  origversion: 1.69.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.68.2
-  origversion: 1.68.2-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: rclone
-  binnames:
-    - golang-github-rclone-rclone-dev
-    - rclone
-  visiblename: rclone
-  version: 1.53.3
-  origversion: 1.53.3-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - toddy@debian.org
-  categories:
-    - golang
-  vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: rclone
-  binnames:
-    - golang-github-rclone-rclone-dev
-    - rclone
-  visiblename: rclone
-  version: 1.60.1
-  origversion: 1.60.1+dfsg-4
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - matthew@debian.org
-    - toddy@debian.org
-  categories:
-    - golang
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: rclone
-  binnames:
-    - golang-github-rclone-rclone-dev
-    - rclone
-  visiblename: rclone
-  version: 1.60.1
-  origversion: 1.60.1+dfsg-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - matthew@debian.org
-    - toddy@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: rclone
-  binnames:
-    - golang-github-rclone-rclone-dev
-    - rclone
-  visiblename: rclone
-  version: 1.60.1
-  origversion: 1.60.1+dfsg-4
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - matthew@debian.org
-    - toddy@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.68.0
-  origversion: 1.68.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: raspbian_testing
-  subrepo: main
-  srcname: rclone
-  binnames:
-    - golang-github-rclone-rclone-dev
-    - rclone
-  visiblename: rclone
-  version: 1.75.2
-  origversion: 1.75.2-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - matthew@debian.org
-    - toddy@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.67.0
-  origversion: 1.67.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.66.0
-  origversion: 1.66.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.65.2
-  origversion: 1.65.2-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.65.1
-  origversion: 1.65.1-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.65.0
-  origversion: 1.65.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.64.2
-  origversion: 1.64.2-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.64.0
-  origversion: 1.64.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.63.1
-  origversion: 1.63.1-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.63.0
-  origversion: 1.63.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.62.2
-  origversion: 1.62.2-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/backports
-  srcname: rclone
-  visiblename: rclone
-  version: 1.73.5
-  origversion: 1.73.5-bp156.2.6.1
-  status: legacy
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT
-  categories:
-    - Productivity/Networking/Web/Utilities
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.71.0
-  origversion: 1.71.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.62.1
-  origversion: 1.62.1-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.62.0
-  origversion: 1.62.0-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.61.1
-  origversion: 1.61.1-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: community
-  srcname: rclone
-  binname: rclone
-  visiblename: rclone
-  version: 1.65.0
-  origversion: 1.65.0-r3
-  status: outdated
-  summary: Rsync for cloud storage
-  maintainers:
-    - mike@crute.us
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.61.0
-  origversion: 1.61.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.60.1
-  origversion: 1.60.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.60.0
-  origversion: 1.60.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.59.2
-  origversion: 1.59.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.70.3
-  origversion: 1.70.3-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/backports
-  srcname: rclone
-  visiblename: rclone
-  version: 1.69.3
-  origversion: 1.69.3-bp156.2.3.2
-  status: legacy
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT
-  categories:
-    - Productivity/Networking/Web/Utilities
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.59.1
-  origversion: 1.59.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.59.0
-  origversion: 1.59.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.58.1
-  origversion: 1.58.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.58.0
-  origversion: 1.58.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
-  version: 1.57.0
-  origversion: 1.57.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: net/rclone
-  binname: rclone
-  visiblename: net/rclone
-  version: 1.75.1
-  origversion: 1.75.1nb2
-  status: outdated
-  summary: Rsync for cloud storage
-  maintainers:
-    - leot@netbsd.org
-  categories:
-    - net
-  vulnerable: true
 - repo: aixtoolbox
   srcname: rclone
   visiblename: rclone
@@ -1262,6 +1051,16 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.74.0
+  origversion: 1.74.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
 - repo: alpine_3_18
   subrepo: community
   srcname: rclone
@@ -1289,6 +1088,16 @@
     - mike@crute.us
   licenses:
     - MIT
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.73.5
+  origversion: 1.73.5-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -1327,6 +1136,20 @@
   origversion: 1.62.2-r6
   status: outdated
   summary: Zsh completions for rclone
+  maintainers:
+    - mike@crute.us
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: community
+  srcname: rclone
+  binname: rclone
+  visiblename: rclone
+  version: 1.65.0
+  origversion: 1.65.0-r3
+  status: outdated
+  summary: Rsync for cloud storage
   maintainers:
     - mike@crute.us
   licenses:
@@ -1499,6 +1322,18 @@
     - mike@crute.us
   licenses:
     - MIT
+  vulnerable: true
+- repo: amazon_2
+  srcname: rclone
+  visiblename: rclone
+  version: 1.55.1
+  origversion: 1.55.1-1.amzn2.0.5
+  status: outdated
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: alpine_3_21
   subrepo: community
@@ -1759,18 +1594,6 @@
   srcname: rclone
   visiblename: rclone
   version: 1.55.1
-  origversion: 1.55.1-1.amzn2.0.1
-  status: outdated
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: rclone
-  visiblename: rclone
-  version: 1.55.1
   origversion: 1.55.1-1.amzn2.0.10
   status: outdated
   summary: Rsync for cloud storage
@@ -1844,90 +1667,6 @@
   visiblename: rclone
   version: 1.55.1
   origversion: 1.55.1-1.amzn2.0.3
-  status: outdated
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: rclone
-  visiblename: rclone
-  version: 1.55.1
-  origversion: 1.55.1-1.amzn2.0.4
-  status: outdated
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: rclone
-  visiblename: rclone
-  version: 1.55.1
-  origversion: 1.55.1-1.amzn2.0.5
-  status: outdated
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: rclone
-  visiblename: rclone
-  version: 1.55.1
-  origversion: 1.55.1-1.amzn2.0.6
-  status: outdated
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: rclone
-  visiblename: rclone
-  version: 1.55.1
-  origversion: 1.55.1-1.amzn2.0.7
-  status: outdated
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: rclone
-  visiblename: rclone
-  version: 1.55.1
-  origversion: 1.55.1-1.amzn2.0.8
-  status: outdated
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: rclone
-  visiblename: rclone
-  version: 1.55.1
-  origversion: 1.55.1-1.amzn2.0.9
-  status: outdated
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: rclone
-  visiblename: rclone
-  version: 1.55.1
-  origversion: 1.55.1-1.amzn2
   status: outdated
   summary: Rsync for cloud storage
   licenses:
@@ -2167,23 +1906,6 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_41
-  subrepo: release
-  srcname: rclone
-  binnames:
-    - rclone
-    - rclone-debuginfo
-    - rclone-debugsource
-  visiblename: rclone
-  version: 1.67.0
-  origversion: 1.67.0-2.fc41
-  status: legacy
-  summary: Rsync for cloud storage
-  licenses:
-    - MIT AND BSD-3-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_41
   subrepo: updates
   srcname: rclone
   binnames:
@@ -2197,6 +1919,23 @@
   summary: Rsync for cloud storage
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND LGPL-3.0-only AND MIT AND MPL-2.0 AND (Apache-2.0 OR MIT)
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_41
+  subrepo: release
+  srcname: rclone
+  binnames:
+    - rclone
+    - rclone-debuginfo
+    - rclone-debugsource
+  visiblename: rclone
+  version: 1.67.0
+  origversion: 1.67.0-2.fc41
+  status: legacy
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT AND BSD-3-Clause
   categories:
     - Unspecified
   vulnerable: true
@@ -2235,23 +1974,6 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_43
-  subrepo: release
-  srcname: rclone
-  binnames:
-    - rclone
-    - rclone-debuginfo
-    - rclone-debugsource
-  visiblename: rclone
-  version: 1.71.0
-  origversion: 1.71.0-1.fc43
-  status: legacy
-  summary: Rsync for cloud storage
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND LGPL-3.0-only AND MIT AND MPL-2.0 AND (Apache-2.0 OR MIT)
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_43
   subrepo: updates
   srcname: rclone
   binnames:
@@ -2265,6 +1987,33 @@
   summary: Rsync for cloud storage
   licenses:
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND LGPL-3.0-only AND MIT AND MPL-2.0 AND (Apache-2.0 OR MIT)
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.75.1
+  origversion: 1.75.1-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: fedora_43
+  subrepo: release
+  srcname: rclone
+  binnames:
+    - rclone
+    - rclone-debuginfo
+    - rclone-debugsource
+  visiblename: rclone
+  version: 1.71.0
+  origversion: 1.71.0-1.fc43
+  status: legacy
+  summary: Rsync for cloud storage
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND LGPL-3.0-only AND MIT AND MPL-2.0 AND (Apache-2.0 OR MIT)
   categories:
     - Unspecified
   vulnerable: true
@@ -2333,23 +2082,6 @@
   summary: Rsync for cloud storage
   licenses:
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND LGPL-3.0-only AND MIT AND MPL-2.0 AND (Apache-2.0 OR MIT)
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_rawhide
-  subrepo: development
-  srcname: rclone
-  binnames:
-    - rclone
-    - rclone-debuginfo
-    - rclone-debugsource
-  visiblename: rclone
-  version: 1.75.2
-  origversion: 1.75.2-2.fc46
-  status: outdated
-  summary: Rsync for cloud storage
-  licenses:
-    - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LGPL-3.0-only AND MIT AND MPL-2.0 AND (Apache-2.0 OR MIT)
   categories:
     - Unspecified
   vulnerable: true
@@ -2647,6 +2379,32 @@
   subrepo: updates/backports
   srcname: rclone
   visiblename: rclone
+  version: 1.69.3
+  origversion: 1.69.3-bp156.2.3.2
+  status: legacy
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Networking/Web/Utilities
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/backports
+  srcname: rclone
+  visiblename: rclone
+  version: 1.73.5
+  origversion: 1.73.5-bp156.2.6.1
+  status: legacy
+  summary: Rsync for cloud storage
+  licenses:
+    - MIT
+  categories:
+    - Productivity/Networking/Web/Utilities
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/backports
+  srcname: rclone
+  visiblename: rclone
   version: 1.74.1
   origversion: 1.74.1-bp156.2.9.1
   status: outdated
@@ -2762,16 +2520,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: pclinuxos
-  srcname: rclone
-  visiblename: rclone
-  version: 1.69.0
-  origversion: 1.69.0-1pclos2025
-  status: outdated
-  summary: A cloud storage cloning tool
-  categories:
-    - Networking/File transfer
-  vulnerable: true
 - repo: pkgsrc_2026_2
   srcname: net/rclone
   binname: rclone
@@ -2784,6 +2532,103 @@
     - leot@netbsd.org
   categories:
     - net
+  vulnerable: true
+- repo: pkgsrc_2026_3
+  srcname: net/rclone
+  binname: rclone
+  visiblename: net/rclone
+  version: 1.75.1
+  origversion: 1.75.1nb2
+  status: outdated
+  summary: Rsync for cloud storage
+  maintainers:
+    - leot@netbsd.org
+  categories:
+    - net
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: rclone
+  binnames:
+    - golang-github-rclone-rclone-dev
+    - rclone
+  visiblename: rclone
+  version: 1.53.3
+  origversion: 1.53.3-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - toddy@debian.org
+  categories:
+    - golang
+  vulnerable: true
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: rclone
+  binnames:
+    - golang-github-rclone-rclone-dev
+    - rclone
+  visiblename: rclone
+  version: 1.60.1
+  origversion: 1.60.1+dfsg-4
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - matthew@debian.org
+    - toddy@debian.org
+  categories:
+    - golang
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: rclone
+  binnames:
+    - golang-github-rclone-rclone-dev
+    - rclone
+  visiblename: rclone
+  version: 1.60.1
+  origversion: 1.60.1+dfsg-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - matthew@debian.org
+    - toddy@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: raspbian_stable
+  subrepo: main
+  srcname: rclone
+  binnames:
+    - golang-github-rclone-rclone-dev
+    - rclone
+  visiblename: rclone
+  version: 1.60.1
+  origversion: 1.60.1+dfsg-4
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - matthew@debian.org
+    - toddy@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: raspbian_testing
+  subrepo: main
+  srcname: rclone
+  binnames:
+    - golang-github-rclone-rclone-dev
+    - rclone
+  visiblename: rclone
+  version: 1.75.2
+  origversion: 1.75.2-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - matthew@debian.org
+    - toddy@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: rosa_2019_1
   subrepo: contrib/release
@@ -2861,6 +2706,22 @@
     - MIT
   vulnerable: true
 - repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: rclone
+  binnames:
+    - rclone
+    - golang-github-ncw-rclone-dev
+  visiblename: rclone
+  version: "1.36"
+  origversion: 1.36-3
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - toddy@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_18_04
   subrepo: bionic-updates/universe
   srcname: rclone
   binnames:
@@ -2876,18 +2737,18 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
+- repo: ubuntu_20_04
+  subrepo: focal-updates/universe
   srcname: rclone
   binnames:
+    - golang-github-rclone-rclone-dev
     - rclone
-    - golang-github-ncw-rclone-dev
   visiblename: rclone
-  version: "1.36"
-  origversion: 1.36-3
+  version: 1.50.2
+  origversion: 1.50.2-2ubuntu0.2
   status: outdated
   maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - toddy@debian.org
   categories:
     - universe/misc
@@ -2908,21 +2769,15 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal-updates/universe
-  srcname: rclone
-  binnames:
-    - golang-github-rclone-rclone-dev
-    - rclone
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
   visiblename: rclone
-  version: 1.50.2
-  origversion: 1.50.2-2ubuntu0.2
-  status: outdated
+  version: 1.73.3
+  origversion: 1.73.3-2~ops2deb
+  status: legacy
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - toddy@debian.org
-  categories:
-    - universe/misc
+    - ops2deb@upciti.com
   vulnerable: true
 - repo: ubuntu_22_04
   subrepo: jammy-updates/universe
@@ -2991,6 +2846,23 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_25_04
+  subrepo: plucky-updates/universe
+  srcname: rclone
+  binnames:
+    - golang-github-rclone-rclone-dev
+    - rclone
+  visiblename: rclone
+  version: 1.60.1
+  origversion: 1.60.1+dfsg-4ubuntu0.25.04.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - matthew@debian.org
+    - toddy@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_25_04
   subrepo: plucky/universe
   srcname: rclone
   binnames:
@@ -3007,15 +2879,15 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_25_04
-  subrepo: plucky-updates/universe
+- repo: ubuntu_25_10
+  subrepo: questing-updates/universe
   srcname: rclone
   binnames:
     - golang-github-rclone-rclone-dev
     - rclone
   visiblename: rclone
   version: 1.60.1
-  origversion: 1.60.1+dfsg-4ubuntu0.25.04.1
+  origversion: 1.60.1+dfsg-4ubuntu2.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3033,23 +2905,6 @@
   visiblename: rclone
   version: 1.60.1
   origversion: 1.60.1+dfsg-4ubuntu2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - matthew@debian.org
-    - toddy@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_25_10
-  subrepo: questing-updates/universe
-  srcname: rclone
-  binnames:
-    - golang-github-rclone-rclone-dev
-    - rclone
-  visiblename: rclone
-  version: 1.60.1
-  origversion: 1.60.1+dfsg-4ubuntu2.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3157,16 +3012,6 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.75.1
-  origversion: 1.75.1-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: devops
-  binname: rclone
-  visiblename: rclone
   version: 1.75.0
   origversion: 1.75.0-2~ops2deb
   status: legacy
@@ -3217,8 +3062,8 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.74.0
-  origversion: 1.74.0-2~ops2deb
+  version: 1.69.1
+  origversion: 1.69.1-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -3227,8 +3072,8 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.73.5
-  origversion: 1.73.5-2~ops2deb
+  version: 1.69.0
+  origversion: 1.69.0-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -3237,8 +3082,8 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.73.3
-  origversion: 1.73.3-2~ops2deb
+  version: 1.68.2
+  origversion: 1.68.2-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -3247,8 +3092,8 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.73.2
-  origversion: 1.73.2-2~ops2deb
+  version: 1.68.1
+  origversion: 1.68.1-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -3257,8 +3102,8 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.73.1
-  origversion: 1.73.1-2~ops2deb
+  version: 1.68.0
+  origversion: 1.68.0-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -3267,8 +3112,8 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.73.0
-  origversion: 1.73.0-2~ops2deb
+  version: 1.67.0
+  origversion: 1.67.0-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -3277,8 +3122,8 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.72.1
-  origversion: 1.72.1-2~ops2deb
+  version: 1.66.0
+  origversion: 1.66.0-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -3287,8 +3132,8 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.72.0
-  origversion: 1.72.0-2~ops2deb
+  version: 1.65.2
+  origversion: 1.65.2-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -3297,8 +3142,8 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.71.2
-  origversion: 1.71.2-2~ops2deb
+  version: 1.65.1
+  origversion: 1.65.1-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -3307,8 +3152,188 @@
   subrepo: devops
   binname: rclone
   visiblename: rclone
-  version: 1.71.1
-  origversion: 1.71.1-2~ops2deb
+  version: 1.65.0
+  origversion: 1.65.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.64.2
+  origversion: 1.64.2-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.64.1
+  origversion: 1.64.1-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.64.0
+  origversion: 1.64.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.63.1
+  origversion: 1.63.1-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.63.0
+  origversion: 1.63.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.62.2
+  origversion: 1.62.2-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.62.1
+  origversion: 1.62.1-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.62.0
+  origversion: 1.62.0-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.61.1
+  origversion: 1.61.1-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.61.0
+  origversion: 1.61.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.60.1
+  origversion: 1.60.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.60.0
+  origversion: 1.60.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.59.2
+  origversion: 1.59.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.59.1
+  origversion: 1.59.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.59.0
+  origversion: 1.59.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.58.1
+  origversion: 1.58.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.58.0
+  origversion: 1.58.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: devops
+  binname: rclone
+  visiblename: rclone
+  version: 1.57.0
+  origversion: 1.57.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
