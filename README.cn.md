@@ -48,22 +48,22 @@ x install rclone
 
 ## 流行度
 
-- **Star**: 61,706 · **Fork**: 5,842 · **开放 issue**: 6,449 · **贡献者**: 1,113
+- **Star**: 61,719 · **Fork**: 5,843 · **开放 issue**: 6,452 · **贡献者**: 1,113
 
 ## 累计统计
 
-- **发布数**: 135 · **已合并 PR**: 2750 · **开放 PR**: 453 · **已关闭 issue**: 5422 · **开放 issue**: 1027 · **提交数**: 10920
+- **发布数**: 135 · **已合并 PR**: 2750 · **开放 PR**: 457 · **已关闭 issue**: 5422 · **开放 issue**: 1030 · **提交数**: 10920
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 26 | 143 | 16 | 85 | 114 |
-| last60d | 2026-10-12 | 2 | 111 | 194 | 52 | 133 | 327 |
-| 90d | 2026-09-12 | 3 | 176 | 233 | 73 | 159 | 540 |
-| last180d | 2026-06-14 | 6 | 327 | 294 | 159 | 212 | 1073 |
-| 360d | 2025-12-16 | 16 | 478 | 369 | 264 | 282 | 1546 |
-| last720d | 2024-12-21 | 29 | 755 | 420 | 524 | 389 | 2454 |
+| 30d | 2026-11-12 | 1 | 25 | 146 | 14 | 87 | 114 |
+| last60d | 2026-10-13 | 2 | 108 | 196 | 50 | 135 | 327 |
+| 90d | 2026-09-13 | 3 | 176 | 236 | 73 | 162 | 540 |
+| last180d | 2026-06-15 | 6 | 324 | 298 | 158 | 214 | 1073 |
+| 360d | 2025-12-17 | 16 | 478 | 373 | 264 | 285 | 1546 |
+| last720d | 2024-12-22 | 29 | 755 | 423 | 524 | 392 | 2453 |
 
 ## Release 资产
 
@@ -121,25 +121,6 @@ x install rclone
 | [SHA256SUMS](https://github.com/rclone/rclone/releases/download/v1.76.1/SHA256SUMS) | 4.7 KiB | `other` |
 | [version.txt](https://github.com/rclone/rclone/releases/download/v1.76.1/version.txt) | 15 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/rclone) 上共有 **256** 个发行版报告此项目。**23** 个 ✅ 已是最新上游版本，**161** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.75.2` | ⚠️ outdated |
-| Debian 14 | `1.75.2` | ⚠️ outdated |
-| Debian 13 | `1.60.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.60.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.60.1` | ⚠️ outdated |
-| Arch | `1.76.1` | ✅ latest |
-| Homebrew | `1.76.1` | ✅ latest |
-| Fedora rawhide | `1.76.1` | ✅ latest |
-| Nix unstable | `1.76.0` | ⚠️ outdated |
-| Void | `1.76.0` | ⚠️ outdated |
-| Alpine edge | `1.76.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.76.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 rclone 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `rclone` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -149,4 +130,4 @@ rclone 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:37:15Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:49:24Z._
