@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 61,719 · **Forks**: 5,843 · **Open issues**: 6,452 · **Contributors**: 1,113
+- **Stars**: 61,737 · **Forks**: 5,850 · **Open issues**: 6,454 · **Contributors**: 1,113
 
 ## Totals (cumulative)
 
-- **Releases**: 135 · **Merged PRs**: 2750 · **Open PRs**: 457 · **Closed issues**: 5422 · **Open issues**: 1030 · **Commits**: 10920
+- **Releases**: 135 · **Merged PRs**: 2750 · **Open PRs**: 463 · **Closed issues**: 5422 · **Open issues**: 1032 · **Commits**: 10920
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 25 | 146 | 14 | 87 | 114 |
-| last60d | 2026-10-13 | 2 | 108 | 196 | 50 | 135 | 327 |
-| 90d | 2026-09-13 | 3 | 176 | 236 | 73 | 162 | 540 |
-| last180d | 2026-06-15 | 6 | 324 | 298 | 158 | 214 | 1073 |
-| 360d | 2025-12-17 | 16 | 478 | 373 | 264 | 285 | 1546 |
-| last720d | 2024-12-22 | 29 | 755 | 423 | 524 | 392 | 2453 |
+| 30d | 2026-11-13 | 1 | 17 | 151 | 7 | 86 | 96 |
+| last60d | 2026-10-14 | 2 | 107 | 202 | 50 | 135 | 265 |
+| 90d | 2026-09-14 | 3 | 173 | 239 | 72 | 162 | 484 |
+| last180d | 2026-06-16 | 6 | 324 | 303 | 158 | 216 | 1065 |
+| 360d | 2025-12-18 | 16 | 477 | 379 | 263 | 287 | 1540 |
+| last720d | 2024-12-23 | 29 | 751 | 429 | 523 | 394 | 2452 |
 
 ## Release assets
 
@@ -130,4 +130,4 @@ Install metadata for rclone lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:49:22Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:04:20Z._
